@@ -16,8 +16,8 @@
 bronko also allows users to run multiple samples of the same strain/species and build a multiple sequence alignment that can be inputted directly into phylogenetics software
 
 > [!IMPORTANT]
-> bronko can now call indels as of v0.1.4! Please note that this aspect of the software is still in early stages
-> (please let me know if you find any bugs). To enable use the `--indels` flag when running `bronko call`
+> bronko can now call indels as of v0.1.4!
+> To enable use the `--indels` flag when running `bronko call`
 > Additional documentation is available in the wiki.  
 
 ### Why use bronko over existing viral variant callers?
